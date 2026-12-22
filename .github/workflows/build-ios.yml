@@ -1,6 +1,9 @@
 name: Build Unsigned iOS IPA
 
-on: [push, workflow_dispatch]
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   build-ios:
@@ -22,6 +25,8 @@ jobs:
       - name: Install CocoaPods dependencies
         run: |
           cd ios/App
+          sed -i.bak -E "s/platform :ios, '[0-9]+\.[0-9]+'/platform :ios, '14.0'/" Podfile
+          rm -f Podfile.bak
           pod install --repo-update
 
       - name: Build unsigned iOS app
