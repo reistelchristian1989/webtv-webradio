@@ -1,0 +1,9 @@
+{
+    "appId": "com.drachi.schneggi.webradio_beta",
+    "appName": "Drachi & Schneggis Web Radio",
+    "webDir": "www",
+    "server": {
+        "androidScheme": "https",
+        "allowNavigation": ["*"]
+    }
+}

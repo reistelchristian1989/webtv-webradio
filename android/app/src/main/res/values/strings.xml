@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Drachi &amp; Schneggis Web Radio</string>
+    <string name="title_activity_main">Drachi &amp; Schneggis Web Radio</string>
+    <string name="package_name">com.drachi.schneggi.webradio</string>
+    <string name="custom_url_scheme">com.drachi.schneggi.webradio</string>
+</resources>

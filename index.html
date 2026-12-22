@@ -6,7 +6,11 @@
     <!-- ERLAUBT ANDROID DAS LADEN ALLER STREAMING-M3U8 & BILDER -->
     <meta http-equiv="Content-Security-Policy" content="default-src * 'unsafe-inline' 'unsafe-eval' data: gap: content: blob:;">
     
+<<<<<<< Updated upstream
     <title>WebTV & WebRADIO</title>
+=======
+    <title>WebTV & WebRADIO v.1.1.85 BETA-PreRelease</title>
+>>>>>>> Stashed changes
     <link rel="stylesheet" href="style.css?v=2">
     <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
 </head>
@@ -14,7 +18,7 @@
     <!-- INTRO VIDEO OVERLAY -->
     <div id="video-overlay">
         <video id="intro-video" autoplay loop playsinline preload="auto">
-            <source src="assets/videos/intro_graph.mp4" type="video/mp4">
+            <source src="assets/videos/intro_graph_hannova.mp4" type="video/mp4">
             Dein Browser unterstützt kein Video.
         </video>
 
@@ -30,7 +34,11 @@
 
         <!-- 1. HOME SCREEN -->
         <div id="home-screen" class="screen active">
+<<<<<<< Updated upstream
             <h1>Drachi&Schneggis WebTV&WebRadio v1.0.0 BETA-PreRelease</h1>
+=======
+            <h1>Drachi & Schneggis Web-TV & Web-Radio v1.1.85 BETA-PreRelease</h1>
+>>>>>>> Stashed changes
             
             <p id="welcome-text">Schön, dass du da bist! Wie heißt du?</p>
 
@@ -304,11 +312,203 @@
 
                 <!-- Rundfunk Berlin-Brandenburg -->
                 <button class="img-btn" onclick="playTvStream('RBB (Brandenburg)', 'https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8')">
-                    <img src="assets/images/IMG_015.PNG" alt="RBB (Brandenburg)">
+                    <img src="assets/images/IMG_014.PNG" alt="RBB (Brandenburg)">
                     <span class="station-name">RBB (Brandenburg)</span>
                 </button>
 
-            
+                <h2>Privat - RTL, ProSIEBEN, Kabel-1,... etc.</h2>
+
+                <h3>NTV</h3>
+
+                <!--NTV-->
+                <button class="img-btn" onclick="playTvStream('NTV', 'https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8')">
+                    <img src="assets/images/IMG_013.PNG" alt="NTV">
+                    <span class="station-name">NTV</span>
+                </button>
+
+                <h3>WELT</h3>
+
+                <!--WELT-->
+                <button class="img-btn" onclick="playTvStream('WELT', 'https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8')">
+                    <img src="assets/images/IMG_014.PNG" alt="WELT">
+                    <span class="station-name">WELT</span>
+                </button>
+
+                <h3>DMAX</h3>
+
+                <!--WELT-->
+                <button class="img-btn" onclick="playTvStream('DMAX', 'https://s2.hopslan.com/DMAX0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_014.PNG" alt="DMAX">
+                    <span class="station-name">DMAX</span>
+                </button>
+
+                <h3>SIXX</h3>
+
+                <!--WELT-->
+                <button class="img-btn" onclick="playTvStream('SIXX', 'https://s2.hopslan.com/SIXX0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_014.PNG" alt="SIXX">
+                    <span class="station-name">SIXX</span>
+                </button>
+
+                <h3>SAT-1,...</h3>
+
+                <!--SAT-1-->
+                <button class="img-btn" onclick="playTvStream('SAT-1', 'https://s5.hopslan.com/satp/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_015.PNG" alt="SAT-1">
+                    <span class="station-name">SAT-1</span>
+                </button>
+
+                <!-- SAT-1 GOLD -->
+                <button class="img-btn" onclick="playTvStream('SAT-1 GOLD', 'https://dash4.antik.sk/live/test_sat_eins_gold_tizen/playlist.m3u8')">
+                    <img src="assets/images/IMG_015.PNG" alt="SAT-1 GOLD">
+                    <span class="station-name">SAT-1 GOLD</span>
+                </button>
+
+                <h3>RTL</h3>
+
+                <!--RTL,...-->
+                <button class="img-btn" onclick="playTvStream('RTL', 'https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8')">
+                    <img src="assets/images/IMG_016.PNG" alt="RTL">
+                    <span class="station-name">RTL</span>
+                </button>
+
+                <!--RTL,...-->
+                <button class="img-btn" onclick="playTvStream('RTL', 'https://s5.hopslan.com/RTL0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_017.PNG" alt="RTL">
+                    <span class="station-name">RTL</span>
+                </button>
+
+                <!--RTL-UP-->
+                <button class="img-btn" onclick="playTvStream('RTL-UP', 'https://s2.hopslan.com/RTLup0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_017.PNG" alt="RTL-UP">
+                    <span class="station-name">RTL-UP</span>
+                </button>
+
+                <!--RTL-NITRO-->
+                <button class="img-btn" onclick="playTvStream('RTL-NITRO', 'https://s2.hopslan.com/NITRO0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_018.PNG" alt="RTL-NITRO">
+                    <span class="station-name">RTL-NITRO</span>
+                </button>
+
+                <!--Super-RTL-->
+                <button class="img-btn" onclick="playTvStream('Super-RTL', 'https://s2.hopslan.com/SUPER0/tracks-v1a1/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_018.PNG" alt="Super-RTL">
+                    <span class="station-name">Super-RTL</span>
+                </button>
+
+                <h3>RTL II</h3>
+
+                <!--RTL II-->
+                <button class="img-btn" onclick="playTvStream('RTL II', 'https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8')">
+                    <img src="assets/images/IMG_019.PNG" alt="RTL II">
+                    <span class="station-name">RTL II</span>
+                </button>
+
+                <!--RTL II-->
+                <button class="img-btn" onclick="playTvStream('RTL II', 'https://s5.hopslan.com/RTL20/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_020.PNG" alt="RTL II">
+                    <span class="station-name">RTL II</span>
+                </button>
+
+                <h3>VOX</h3>
+
+                <!--VOX-->
+                <button class="img-btn" onclick="playTvStream('VOX', 'https://s5.hopslan.com/VOX0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_021.PNG" alt="VOX">
+                    <span class="station-name">VOX</span>
+                </button>
+
+                <!--VOX UP-->
+                <button class="img-btn" onclick="playTvStream('VOX UP', 'https://s2.hopslan.com/VOXup0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_021.PNG" alt="VOX UP">
+                    <span class="station-name">VOX UP</span>
+                </button>
+
+                <h3>Kabel_Eins</h3>
+
+                <!--Kabel_Eins-->
+                <button class="img-btn" onclick="playTvStream('Kabel_Eins', 'https://dash4.antik.sk/live/test_kabel_eins_tizen/playlist.m3u8')">
+                    <img src="assets/images/IMG_022.PNG" alt="Kabel_Eins">
+                    <span class="station-name">Kabel_Eins</span>
+                </button>
+
+                <!--Kabel_Eins-DoKu-->
+                <button class="img-btn" onclick="playTvStream('Kabel_Eins-DoKu', 'https://s2.hopslan.com/DOKU0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_022.PNG" alt="Kabel_Eins-DoKu">
+                    <span class="station-name">Kabel_Eins-DoKu</span>
+                </button>
+
+                <h3>Pro-SIEBEN</h3>
+
+                <!--Pro-Sieben-->
+                <button class="img-btn" onclick="playTvStream('Pro-Sieben', 'https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8')">
+                    <img src="assets/images/IMG_023.PNG" alt="Pro-Sieben">
+                    <span class="station-name">Pro-Sieben</span>
+                </button>
+
+                <!--Pro-Sieben-MAXX-->
+                <button class="img-btn" onclick="playTvStream('Pro-Sieben-MAXX', 'https://s2.hopslan.com/PRO7MAXX0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_024.PNG" alt="Pro-Sieben-MAXX">
+                    <span class="station-name">Pro-Sieben-MAXX</span>
+                </button>
+
+                <h3>TELE-5</h3>
+
+                <!--TELE-5-->
+                <button class="img-btn" onclick="playTvStream('TELE-5', 'https://s2.hopslan.com/TELE50/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_025.PNG" alt="TELE-5">
+                    <span class="station-name">TELE-5</span>
+                </button>
+
+                <h3>TLC</h3>
+
+                <!--TELE-5-->
+                <button class="img-btn" onclick="playTvStream('TLC', 'https://s2.hopslan.com/TLC0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_025.PNG" alt="TLC">
+                    <span class="station-name">TLC</span>
+                </button>
+
+                <h3>Comedy Central</h3>
+
+                <!--Comedy Central-->
+                <button class="img-btn" onclick="playTvStream('Comedy Central', 'https://ma.anixa.tv/clips/stream/comedy_central/playlist.php')">
+                    <img src="assets/images/IMG_026.PNG" alt="Comedy Central">
+                    <span class="station-name">Comedy Central</span>
+                </button>
+
+                <h3>Disney Channel</h3>
+
+                <!--Disney Channel-->
+                <button class="img-btn" onclick="playTvStream('Disney Channel', 'https://s2.hopslan.com/DISNEY0/rewind-150.m3u8')">
+                    <img src="assets/images/IMG_026.PNG" alt="Disney Channel">
+                    <span class="station-name">Disney Channel</span>
+                </button>
+
+                <h3>Deluxe Music</h3>
+
+                <!--Deluxe Music-->
+                <button class="img-btn" onclick="playTvStream('Deluxe Music', 'https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8')">
+                    <img src="assets/images/IMG_001.PNG" alt="Deluxe Music">
+                    <span class="station-name">Deluxe Music</span>
+                </button>
+
+                <!--Deluxe Dance-->
+                <button class="img-btn" onclick="playTvStream('Deluxe Dance', 'https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8')">
+                    <img src="assets/images/IMG_002.PNG" alt="Deluxe Dance">
+                    <span class="station-name">Deluxe Dance</span>
+                </button>
+
+                <!--Deluxe Lounge-->
+                <button class="img-btn" onclick="playTvStream('Deluxe Lounge', 'https://jmp2.uk/stvp-CHAJ0500413A')">
+                    <img src="assets/images/IMG_003.PNG" alt="Deluxe Lounge">
+                    <span class="station-name">Deluxe Lounge</span>
+                </button>
+
+                <!--Deluxe Rap-->
+                <button class="img-btn" onclick="playTvStream('Deluxe Rap', 'https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8')">
+                    <img src="assets/images/IMG_004.PNG" alt="Deluxe Lounge">
+                    <span class="station-name">Deluxe Rap</span>
+                </button>
 
             </div> <!-- Ende .station-list -->
 
